@@ -1,0 +1,6 @@
+python3 Day3/partA.py < inputs/input-test.txt > output.txt
+Sample on how to run 
+
+Reduced commands 
+test_run 2A -> Runs Day2 PartA on inputs/input-test.txt 
+actual_run 2A -> Runs Day2 PartA on inputs/input.txt
