@@ -4,3 +4,5 @@ Sample on how to run
 Reduced commands 
 test_run 2A -> Runs Day2 PartA on inputs/input-test.txt 
 actual_run 2A -> Runs Day2 PartA on inputs/input.txt
+trt -> Runs test.py against the test input 
+art -> Runs test.py against the actual input
