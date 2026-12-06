@@ -11,4 +11,4 @@
 6A - Finding center of grid, given adjacency list 
 6B - Finding the coordinates of a point in grid, given three coordinates. 
 
-Worth revision problems - 6B,5B 
+Worth revision problems - 6B > 3B > 5B
