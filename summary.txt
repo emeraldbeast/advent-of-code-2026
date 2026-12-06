@@ -1,0 +1,14 @@
+1A - Use of Counter() and reverse sorting 
+1B - Use of Counter() and normal sorting 
+2A - Brute force 
+2B - Greedily making program and then brute force 
+3A - Counting squares with sides parallel to X and Y axis  
+3B - Counting squares with any orientation 
+4A - Brute force 
+4B - Brute force on top of 4A 
+5A - Parsing + Brute Force (Can be solved using DFS on values + steps)
+5B - DFS on values
+6A - Finding center of grid, given adjacency list 
+6B - Finding the coordinates of a point in grid, given three coordinates. 
+
+Worth revision problems - 6B,5B 
