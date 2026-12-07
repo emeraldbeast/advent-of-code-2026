@@ -10,5 +10,7 @@
 5B - DFS on values
 6A - Finding center of grid, given adjacency list 
 6B - Finding the coordinates of a point in grid, given three coordinates. 
+7A - Recursive DFS 
+7B - Use of numpy in Question ig?
 
-Worth revision problems - 6B > 3B > 5B
+Worth revision problems - 6B > 3B > 5B > 7B
