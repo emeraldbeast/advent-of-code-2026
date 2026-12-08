@@ -12,5 +12,7 @@
 6B - Finding the coordinates of a point in grid, given three coordinates. 
 7A - Recursive DFS 
 7B - Use of numpy in Question ig?
+8A - Brute force 
+8B - Interesting optimisation using Recursion
 
-Worth revision problems - 6B > 3B > 5B > 7B
+Worth revision problems - 6B > 3B > 5B > 8B > 7B
