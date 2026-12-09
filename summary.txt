@@ -14,5 +14,7 @@
 7B - Use of numpy in Question ig?
 8A - Brute force 
 8B - Interesting optimisation using Recursion
+9A - Good problem, but brute force 
+9B - Genius problem (use of backtracking)
 
-Worth revision problems - 6B > 3B > 5B > 8B > 7B
+Worth revision problems - 6B > 9B > 3B > 5B > 8B > 7B
