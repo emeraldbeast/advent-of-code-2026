@@ -16,5 +16,7 @@
 8B - Interesting optimisation using Recursion
 9A - Good problem, but brute force 
 9B - Genius problem (use of backtracking)
+10A - BFS Based Problem 
+10B - Same instruction to all robots, Interesting
 
-Worth revision problems - 6B > 9B > 3B > 5B > 8B > 7B
+Worth revision problems - 6B > 9B > 3B > 10B > 5B > 8B > 7B
