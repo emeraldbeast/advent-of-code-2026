@@ -20,5 +20,6 @@
 10B - Same instruction to all robots, Interesting
 11A - Brute force 
 11B - Interesting optimisation using low,high limits and reverse DFS
+12A - Bored of it atp 
 
 Worth revision problems - 6B > 9B > 3B > 10B > 5B > 8B > 7B
